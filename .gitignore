@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.local
+
+# Runtime artifacts
+*.sqlite
+*.sqlite3
+*.db
+backend/app/runtime/_generated/
+.cache/
+llm_cache/
+
+# Eval outputs
+eval/report.md
+eval/metrics.json
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env

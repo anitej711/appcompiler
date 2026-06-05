@@ -1,0 +1,17 @@
+# --- Web framework / ASGI ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# --- Data modeling / contracts ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# --- Runtime: dynamic ORM for generated apps ---
+SQLAlchemy==2.0.36
+
+# --- LLM provider (Gemini) ---
+google-generativeai==0.8.3
+
+# --- Utilities ---
+python-dotenv==1.0.1
+httpx==0.28.1
